@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daksh Shah | Portfolio</title>
+    <link rel="icon" href="assets/logo.svg">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="top">
+        <a class="logo" href="index.html"><img src="assets/logo.png" alt="Daksh Shah logo"></a>
+        <input type="checkbox" id="menu" aria-label="Open menu"><label for="menu" class="burger">Menu</label>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#work">Projects</a></li>
+                <li><a href="#hire">Hire me</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Daksh Shah</h1>
+            <p>B.Tech student in AI and Data Science, 4th year, CGPA 7.54.</p>
+            <a class="btn" href="#work">See projects</a> <a class="btn alt" href="#hire">Contact me</a><span
+                class="orb"></span>
+        </section>
+        <section id="about">
+            <h2>About</h2>
+            <div class="split"><img src="assets/Daksh.jpeg" alt="Abstract illustration">
+                <div>
+                    <p class="lead">I have hands-on experience building production mobile and web apps.</p>
+                    <br>
+                    <h3>Experience</h3>
+                    <p><strong>Junior Web Developer Intern, Shwez Studio, Goregaon</strong><br>May 2023 to November
+                        2023. Led frontend work on docux.ai with Markdown, HTML and CSS, joined agile code reviews and
+                        improved UI from product feedback.</p>
+                </div>
+            </div>
+            <h3>Education</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>Institute</th>
+                        <th>Years</th>
+                        <th>Score</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>B.Tech, AI and Data Science</td>
+                        <td>Ajeenkya D.Y. Patil University, Pune</td>
+                        <td>2024 to 2027</td>
+                        <td>7.54 CGPA</td>
+                    </tr>
+                    <tr>
+                        <td>Diploma, Computer Engineering</td>
+                        <td>V.P.M’s Polytechnic, Thane</td>
+                        <td>2021 to 2024</td>
+                        <td>77%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul class="chips">
+                <li>React</li>
+                <li>Flutter</li>
+                <li>Firebase</li>
+                <li>Supabase</li>
+                <li>Cloudflare</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>SQL</li>
+                <li>C++</li>
+                <li>Java</li>
+                <li>SAP ABAP</li>
+            </ul>
+            <h3>Certifications</h3>
+            <ul>
+                <li>Complete AI &amp; Machine Learning, Data Science Bootcamp, Udemy (2024)</li>
+                <li>3D Modeling with Blender, Cursa (2025)</li>
+                <li>SAP Certified, Back-End Developer, ABAP Cloud (July 2026)</li>
+            </ul>
+        </section>
+        <section id="work">
+            <h2>Projects</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>Blackie Sneakers Cafe</h3>
+                    <p><em>June 2026 to present</em></p>
+                    <p>Full-stack shoe reseller store built with React, Vite, Supabase, Firebase Auth, Cloudflare R2 and
+                        Razorpay, with inventory, coupons, order tracking and an admin dashboard. <a
+                            href="https://blackiesneakerscafe.com">Visit site</a></p>
+                </article>
+                <article class="card">
+                    <h3>Netralaya website</h3>
+                    <p><em>Swaraashi Netralaya</em></p>
+                    <p>Responsive, mobile-first eye hospital site in React and Vite, with services, doctor profiles and
+                        branches. <a href="https://swaraashinetralayaweab-1.vercel.app">Visit site</a></p>
+                </article>
+                <article class="card">
+                    <h3>Appointment booking app</h3>
+                    <p><em>Swaraashi Netralaya</em></p>
+                    <p>Mobile app for patients to book and manage appointments, with real-time data handling.</p>
+                </article>
+                <article class="card">
+                    <h3>Beauty Corner</h3>
+                    <p><em>Shwez Studio</em></p>
+                    <p>E-commerce app with product browsing, cart and checkout, shaped by direct client feedback.</p>
+                </article>
+            </div>
+        </section>
+        <section id="hire">
+            <h2>Hire me</h2>
+            <form action="mailto:Dakshshah377@gmail.com" method="post" enctype="text/plain">
+                <fieldset>
+                    <legend>Personal information</legend>
+                    <label for="n">Name</label><input id="n" name="name" required placeholder="Your name">
+                    <label for="e">Email</label><input id="e" type="email" name="email" required
+                        placeholder="you@example.com">
+                    <label for="p">Phone</label><input id="p" type="tel" name="phone" pattern="[0-9]{10}"
+                        placeholder="10 digits">
+                </fieldset>
+                <fieldset>
+                    <legend>Education and domain</legend>
+                    <label for="c">College or company</label><input id="c" name="college">
+                    <label for="q">Qualification</label><input id="q" name="qualification">
+                    <label for="d">Domain</label><select id="d" name="domain">
+                        <option>Web development</option>
+                        <option>Mobile apps</option>
+                        <option>AI and data science</option>
+                    </select>
+                    <label for="m">Message</label><textarea id="m" name="message" rows="3"></textarea>
+                </fieldset>
+                <button type="submit">Send message</button> <button type="reset">Reset form</button>
+            </form>
+        </section>
+    </main>
+    <footer id="contact">
+        <h2>Contact</h2>
+        <address>Thane, Maharashtra</address>
+        <p><a href="mailto:Dakshshah377@gmail.com">Dakshshah377@gmail.com</a> | <a
+                href="tel:+919867088831">9867088831</a></p>
+        <p><a href="https://linkedin.com/in/dakshshah-dev" target="_blank" rel="noopener">LinkedIn</a> | <a
+                href="https://blackiesneakerscafe.com" target="_blank" rel="noopener">Latest website</a></p>
+    </footer>
+</body>
+
+</html>
